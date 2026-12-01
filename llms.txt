@@ -1,0 +1,17 @@
+# ViSNET AI
+
+> ViSNET AI (Visnet AI Technology Pvt Ltd) builds infrastructure intelligence: computer vision and spatial AI on inspection capture, so teams get classified, dimensioned defects and a measurable twin of the asset. The same stack runs EHS & Workforce Intelligence, so site risk can show up before someone gets hurt. MRLAYOUT is part of that EHS and site-layout work. Contact: [krishna.ceo@visnetai.co](mailto:krishna.ceo@visnetai.co)
+
+Founded in 2022. This file lists the public pages on visnetai.co.
+
+## Products
+
+- [Home]([https://visnetai.co/](https://visnetai.co/)): Company overview, research, about, and contact.
+- [Structural Inspection]([https://visnetai.co/products/structural.html](https://visnetai.co/products/structural.html)): AI-powered drone structural inspection for defect detection and analysis, including cracks, spalling, rebar exposure, and corrosion.
+- [Cloud Drone Management System]([https://visnetai.co/products/dms.html](https://visnetai.co/products/dms.html)): Drone fleet management with live streaming, flight planning, telemetry, and media storage.
+
+## Contact
+
+- Email: [krishna.ceo@visnetai.co](mailto:krishna.ceo@visnetai.co)
+- LinkedIn: [ViSNET AI]([https://in.linkedin.com/company/visnet-ai-private-limited](https://in.linkedin.com/company/visnet-ai-private-limited))
+
